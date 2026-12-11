@@ -5,3 +5,7 @@ class Product:
         self.category = category
         self.price = price
         self.quantity = quantity
+
+
+    def display_product(self):
+        print(f"Product ID:{self.product_id} Name:{self.name} Category:{self.category} Price:{self.price} Quantity:{self.quantity}")
